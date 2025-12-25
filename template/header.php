@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Payroll App</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container-fluid">
+        <a class="navbar-brand fw-bold" href="../dashboard.php">Payroll</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="../dashboard.php">Dashboard</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="../jabatan/jabatan.php">Jabatan</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="../karyawan/karyawan.php">Karyawan</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="../gaji/gaji.php">Gaji</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-warning" href="../logout.php">Logout</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
